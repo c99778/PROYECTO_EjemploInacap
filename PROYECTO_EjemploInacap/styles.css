@@ -1,0 +1,19 @@
+/* estilos generales*/
+body{
+    font-family: Arial, sans-serif, Helvetica, sans-serif;
+    margin: 20px;
+    background-color: aqua;
+
+    }
+    /* encabezado*/
+    header{
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 20px;
+        background-color: rgba(230, 206, 23, 0.952);
+    }
+    /* pie de la página*/
+    footer{
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 20px;
+        background-color:rgba(230, 206, 23, 0.952);
+    }
